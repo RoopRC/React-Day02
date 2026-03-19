@@ -1,0 +1,23 @@
+*{
+  background-color:rgb(10, 6, 6);
+  color:aqua;
+  font-size:monospace;
+}
+.card{
+  border:5px solid yellow;
+  padding:40px;
+  width:300px;
+  margin:200px auto;
+  border-radius: 20px;
+}
+nav{
+  display: flex;
+  justify-content:center;
+  gap: 20px;
+}
+h1{
+  color: white;
+}
+ul{
+  
+}
